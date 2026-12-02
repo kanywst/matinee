@@ -42,7 +42,7 @@ That opens on `hello`, the smallest complete example, and plays immediately: its
 make video PROJECT=hello
 ```
 
-`projects/` also carries three real ones: [y509](https://github.com/kanywst/y509), [prpr](https://github.com/kanywst/prpr) and [brtc](https://github.com/kanywst/brtc). Their tapes disagree about theme, resolution, framerate and comment style, which is deliberate — that variety is what the parser is built against. Their recordings are not checked in, so building one means cloning that repo to the path its `script.yaml` names and running `make video PROJECT=<id>`.
+`projects/` also carries three real ones: [y509](https://github.com/dyokto/y509), [prpr](https://github.com/kanywst/prpr) and [brtc](https://github.com/kanywst/brtc). Their tapes disagree about theme, resolution, framerate and comment style, which is deliberate — that variety is what the parser is built against. Their recordings are not checked in, so building one means cloning that repo to the path its `script.yaml` names and running `make video PROJECT=<id>`.
 
 ## Install
 
@@ -110,7 +110,7 @@ Python runs through [uv](https://docs.astral.sh/uv/) — each script declares it
 id: y509
 title: y509
 subtitle: X.509 chains in your terminal.
-repo: github.com/kanywst/y509
+repo: github.com/dyokto/y509
 accent: "#a6e3a1"
 lang: en
 

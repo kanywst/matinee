@@ -2,7 +2,7 @@
   "id": "y509",
   "title": "y509",
   "subtitle": "X.509 chains in your terminal — catches the missing intermediates and bad ordering that break curl but not browsers.",
-  "repo": "github.com/kanywst/y509",
+  "repo": "github.com/dyokto/y509",
   "accent": "#a6e3a1",
   "terminalDurationMs": 27880,
   "terminalWidth": 2280,
