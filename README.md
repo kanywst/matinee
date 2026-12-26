@@ -13,6 +13,9 @@ https://github.com/user-attachments/assets/a5e3764a-c2af-4185-9358-72b9c32003a2
 
 # matinee
 
+> [!NOTE]
+> matinee is archived and no longer maintained (2026-12-27). v0.1.0 is the last release. Fork it if you want to keep using it.
+
 Turn a [VHS](https://github.com/charmbracelet/vhs) `.tape` into a narrated, chaptered demo video.
 
 > [!NOTE]
